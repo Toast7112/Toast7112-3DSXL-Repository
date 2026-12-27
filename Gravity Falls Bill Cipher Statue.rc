@@ -1,0 +1,89 @@
+[info]
+shorttitle=Somewhere in the Woods
+longtitle=Gravity Falls Bill Cipher Statue
+publisher=Will Storey
+icon=bill statue icon.png
+smallicon=bill statue icon small.png
+cero=32
+
+[frames]
+top.type=texture
+top.frame=single
+bottom.type=texture
+bottom.frame=single
+
+[textures]
+top.image=top screen bill statue.png
+bottom.image=bottom screen bill statue.png
+
+[colors]
+cursorcolor.dark=0x79854c
+cursorcolor.main=0xd3d9d4
+cursorcolor.light=0xb6bd75
+cursorcolor.glow=0xd3d9d4
+foldercolor.dark=0x3e4926
+foldercolor.main=0x79854c
+foldercolor.light=0xb6bd75
+foldercolor.shadow=0x000000
+filecolor.dark=0x79854c
+filecolor.main=0xd3d9d4
+filecolor.light=0xffffff
+filecolor.shadow=0x3e4926ff
+open.textshadowpos=0
+open.dark=0x1f110d
+open.main=0x593424
+open.light=0x966444
+open.glow=0x000000
+open.shadow=0x0000000
+open.textshadow=0xb58963
+open.textmain=0xd4b58d
+open.textselected=0xb58963
+close.textshadowpos=0
+close.dark=0x966444
+close.main=0xb58963
+close.light=0xd4b58d
+close.glow=0x000000
+close.shadow=0x0000000
+close.textshadow=0x3b2118
+close.textmain=0x593424
+close.textselected=0x1f110d
+folderarrowcolor.textshadowpos=0
+folderarrowcolor.dark=0x3e4926
+folderarrowcolor.main=0x3e4926
+folderarrowcolor.light=0x5b6739
+folderarrowcolor.glow=0x000000
+folderarrowcolor.shadow=0x0000000
+folderarrowcolor.textshadow=0xb6bd75
+folderarrowcolor.textmain=0xb6bd75
+folderarrowcolor.textselected=0x959f5f
+arrowbuttoncolor.dark=0x3e4926
+arrowbuttoncolor.main=0x3e4926
+arrowbuttoncolor.light=0x959f5f
+arrowbuttoncolor.shadow=0x0000000
+arrowcolor.border=0x79854c
+arrowcolor.unpressed=0x959f5f
+arrowcolor.pressed=0x79854c
+bottomcornerbuttoncolor.dark=0xd4b58d
+bottomcornerbuttoncolor.main=0x593424
+bottomcornerbuttoncolor.light=0x593424
+bottomcornerbuttoncolor.shadow=0x000000
+bottomcornerbuttoncolor.iconmain=0xd4b58d
+bottomcornerbuttoncolor.iconlight=0xd4b58d
+bottomcornerbuttoncolor.icontextmain=0x000000
+topcornerbuttoncolor.main=0x593424
+topcornerbuttoncolor.light=0x000000
+topcornerbuttoncolor.shadow=0x593424
+topcornerbuttoncolor.textmain=0xd4b58d
+folderbgcolor.dark=0x3e4926
+folderbgcolor.main=0x959f5f
+folderbgcolor.light=0x79854c
+folderbgcolor.shadow=0x232b15ff
+gametext.main=0xb6bd75
+gametext.light=0x000000
+gametext.shadow=0x0000000
+gametext.textmain=0x232b15
+demotextcolor.main=0xd4b58d
+demotextcolor.textmain=0x1f110d
+
+[audio]
+bgm=../../Music/gravity falls dreamscaperers outro.bcstm
